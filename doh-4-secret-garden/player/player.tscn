@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bxp6bsj46y8i7"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_pkk0o"]
+
+[node name="Player" type="CharacterBody3D" unique_id=1021828115]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=795253171]
+shape = SubResource("CapsuleShape3D_pkk0o")
